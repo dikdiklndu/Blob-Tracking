@@ -1,0 +1,2 @@
+BLOB LIVE V6 Mobile Edition
+Extract ZIP. Upload all files in this folder to an HTTPS static host (e.g. Netlify Drop). Open in Safari, tap START, allow camera. Share > Add to Home Screen. Fullscreen on iPhone uses a CSS fallback; opening from Home Screen removes normal browser chrome. Tap the visual to show/hide toolbar while fullscreen. Snap opens PNG preview, long-press to save or download. FPS is a target, not guaranteed. No camera data is uploaded.
